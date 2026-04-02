@@ -1,6 +1,7 @@
 package house;
 
 abstract class Apartment {
+
     int squareFootage;
     int numberOfBedrooms;
 

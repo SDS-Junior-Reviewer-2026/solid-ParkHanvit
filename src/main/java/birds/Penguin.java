@@ -1,6 +1,6 @@
 package birds;
 
-public class Penguin implements Bird {
+public class Penguin implements SwimBird {
     String currentLocation;
     int numberOfFeathers;
 
@@ -12,9 +12,9 @@ public class Penguin implements Bird {
         this.numberOfFeathers -= 1;
     }
 
-    public void fly() {
-        throw new UnsupportedOperationException();
-    }
+//    public void fly() {
+//        throw new UnsupportedOperationException();
+//    }
 
     public void swim() {
         this.currentLocation = "in the water";

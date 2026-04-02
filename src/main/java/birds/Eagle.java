@@ -1,6 +1,6 @@
 package birds;
 
-public class Eagle implements Bird {
+public class Eagle implements FlyBird {
     String currentLocation;
     int numberOfFeathers;
 

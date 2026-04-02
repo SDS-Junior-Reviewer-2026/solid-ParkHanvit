@@ -1,5 +1,7 @@
 package vehicle;
 
+import static java.lang.Math.min;
+
 public class Vehicle {
 
     private final int maxFuel;
@@ -10,10 +12,6 @@ public class Vehicle {
         remainingFuel = maxFuel;
     }
 
-    // this is not a car's responsibility.
-    public void reFuel(){
-        remainingFuel = maxFuel;
-    }
 
     public int getMaxFuel() {
         return maxFuel;
@@ -25,6 +23,10 @@ public class Vehicle {
 
     public void setRemainingFuel(final int remainingFuel) {
         this.remainingFuel = remainingFuel;
+    }
+
+    public void addFuel(final int fuel) {
+        remainingFuel = min(remainingFuel+fuel, maxFuel);
     }
 
     public void accelerate() {

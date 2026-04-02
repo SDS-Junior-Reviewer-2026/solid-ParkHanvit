@@ -1,10 +1,9 @@
 package house;
 
-public class UnitUpgrader {
-    public void upgrade(Apartment apartment) {
-        apartment.squareFootage += 40;
+public abstract class UnitUpgrader {
+    public void upgrade(Apartment apartment){};
 
-        if (apartment.getClass() != Studio.class)
-            apartment.numberOfBedrooms += 1;
+    public void upgradeFootage(Apartment apartment) {
+        apartment.squareFootage += 40;
     }
 }
